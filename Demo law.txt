@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الميثاق الدولي المقترح لمنع تولي السلطة</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+.section { margin-bottom: 30px; }
+h1, h2 { text-align: center; }
+.arabic { direction: rtl; text-align: right; }
+.english { direction: ltr; text-align: left; }
+ol { margin-left: 20px; }
+</style>
+</head>
+<body>
+
+<div class="section arabic">
+<h1>الميثاق الدولي المقترح لمنع تولي السلطة بعد الانقلابات والثورات المسلحة</h1>
+<p>موجه إلى: الجمعية العامة للأمم المتحدة</p>
+<p>مقدّم من: ديمقراطي حقيقي</p>
+<hr>
+<h2>الديباجة</h2>
+<p>إن الأطراف الموقعة على هذا الميثاق، ... يوافقون على ما يلي:</p>
+</div>
+
+<div class="section english">
+<h1>Proposed International Charter to Prevent Seizure of Power after Coups and Armed Revolutions</h1>
+<p>Submitted to: United Nations General Assembly</p>
+<p>Presented by: A True Democrat</p>
+<hr>
+<h2>Preamble</h2>
+<p>The signatories of this charter, ... agree as follows:</p>
+</div>
+
+<div class="section arabic">
+<h2>الفصل الأول: التعاريف</h2>
+<p><strong>المادة 1.1:</strong> “انقلاب عسكري” هو أي عملية تهدف لإزاحة الحكومة الشرعية باستخدام القوة العسكرية أو شبه العسكرية.</p>
+<p><strong>المادة 1.2:</strong> “ثورة مسلحة” هي أي حركة منظمة تستخدم القوة لإسقاط الحكومة القائمة.</p>
+<p><strong>المادة 1.3:</strong> “الحكومة الشرعية السابقة” هي الحكومة المنتخبة أو المعترف بها دوليًا قبل الانقلاب أو الثورة.</p>
+<p><strong>المادة 1.4:</strong> “جريمة مادية” تشمل الفساد المالي، الاستيلاء على ممتلكات الدولة، أو أي جريمة تتعلق بالمال العام.</p>
+<p><strong>المادة 1.5:</strong> “جريمة سياسية” تشمل الانقلاب، الخيانة العظمى، أو أي أعمال تهدد استقرار الدولة.</p>
+<p><strong>المادة 1.6:</strong> “جريمة إنسانية” تشمل الانتهاكات الجسيمة لحقوق الإنسان، جرائم الحرب، أو أي أعمال تهدد كرامة الإنسان أو حياته.</p>
+</div>
+
+<div class="section english">
+<h2>Chapter 1: Definitions</h2>
+<p><strong>Article 1.1:</strong> “Military coup” means any operation aimed at removing the legitimate government using military or paramilitary force.</p>
+<p><strong>Article 1.2:</strong> “Armed revolution” means any organized movement using force to overthrow the existing government.</p>
+<p><strong>Article 1.3:</strong> “Previous legitimate government” refers to the elected or internationally recognized government prior to the coup or revolution.</p>
+<p><strong>Article 1.4:</strong> “Material crime” includes financial corruption, seizure of state property, or any crime related to public funds.</p>
+<p><strong>Article 1.5:</strong> “Political crime” includes coup, high treason, or acts threatening state stability.</p>
+<p><strong>Article 1.6:</strong> “Humanitarian crime” includes serious human rights violations, war crimes, or acts threatening human dignity or life.</p>
+</div>
+
+<!-- يمكنك إضافة بقية الفصول والمواد بنفس الطريقة -->
+
+<div class="section arabic">
+<h2>النتائج المتوقعة من الميثاق</h2>
+<ol>
+<li>منع الانقلابيين ومن ثبت تورطهم في الجرائم من الاستحواذ على السلطة.</li>
+<li>ضمان حق الحكومة أو القادة الشرعيين السابقين غير المتورطين في الجرائم بالمشاركة الديمقراطية.</li>
+<li>ربط شرعية الحكومة بالاعتراف الدولي، وحماية الانتقال السلمي وبناء المؤسسات الدستورية المستدامة.</li>
+<li>وضع آليات دولية لمراقبة الانتخابات والتحقق من نزاهتها.</li>
+</ol>
+</div>
+
+<div class="section english">
+<h2>Expected Outcomes</h2>
+<ol>
+<li>Prevent coup leaders and proven offenders from seizing power.</li>
+<li>Guarantee the right of previous legitimate governments or leaders not involved in crimes to participate democratically.</li>
+<li>Link government legitimacy to international recognition, protect peaceful transition, and build sustainable constitutional institutions.</li>
+<li>Establish international mechanisms to monitor elections and ensure their integrity.</li>
+</ol>
+</div>
+
+</body>
+</html>
